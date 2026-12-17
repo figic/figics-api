@@ -3,13 +3,13 @@ import { ConfigService } from '@nestjs/config';
 import { NestFactory } from '@nestjs/core';
 import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 import cors from 'cors';
-import type { NextFunction, Request, Response } from 'express';
+import type { Application, NextFunction, Request, Response } from 'express';
 import helmet from 'helmet';
 import { AppModule } from './app.module.js';
 import { isPublicBrowserPath } from './common/cors-policy.js';
 import { AllExceptionsFilter } from './common/filters/all-exceptions.filter.js';
 
-async function bootstrap() {
+async function bootstrap(): Promise<Application> {
   const app = await NestFactory.create(AppModule);
   const config = app.get(ConfigService);
   for (const key of ['MONGODB_URI', 'JWT_SECRET', 'CORS_ORIGINS'] as const) {
@@ -66,8 +66,13 @@ async function bootstrap() {
   SwaggerModule.setup('api/docs', app, document);
   app.enableShutdownHooks();
 
-  const port = Number(config.get<string>('PORT') ?? 4100);
-  await app.listen(port);
+  if (process.env.VERCEL) {
+    await app.init();
+  } else {
+    const port = Number(config.get<string>('PORT') ?? 4100);
+    await app.listen(port);
+  }
+  return app.getHttpAdapter().getInstance();
 }
 
-void bootstrap();
+export default await bootstrap();
