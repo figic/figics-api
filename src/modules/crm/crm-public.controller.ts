@@ -1,6 +1,4 @@
-import { existsSync, readFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { readFileSync } from 'node:fs';
 import { Body, Controller, Get, Header, Headers, Param, Post, Res } from '@nestjs/common';
 import { ApiCreatedResponse, ApiOkResponse, ApiProduces, ApiTags } from '@nestjs/swagger';
 import type { Response } from 'express';
@@ -12,20 +10,7 @@ import {
   PublicWebsiteEventDto,
 } from './dto/crm.dto.js';
 
-function readEmbedScript(): string {
-  const candidates = [
-    join(dirname(fileURLToPath(import.meta.url)), 'public', 'embed.js'),
-    join(process.cwd(), 'src', 'modules', 'crm', 'public', 'embed.js'),
-    join(process.cwd(), 'dist', 'modules', 'crm', 'public', 'embed.js'),
-  ];
-  const path = candidates.find((candidate) => existsSync(candidate));
-  if (!path) {
-    throw new Error('CRM embed.js was not found next to the API bundle');
-  }
-  return readFileSync(path, 'utf8');
-}
-
-const embedScript = readEmbedScript();
+const embedScript = readFileSync(new URL('./public/embed.js', import.meta.url), 'utf8');
 
 @ApiTags('public-crm')
 @Controller('public/crm')
