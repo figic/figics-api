@@ -1,6 +1,6 @@
 import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
 import { IsIn, ValidateIf } from 'class-validator';
-import { PLATFORM_ROLES } from '../../../common/enums';
+import { PLATFORM_ROLES } from '../../../common/enums.js';
 
 export class UpdatePlatformRoleDto {
   @ApiProperty({ nullable: true, enum: PLATFORM_ROLES })

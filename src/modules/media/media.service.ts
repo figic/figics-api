@@ -7,14 +7,14 @@ import {
 import { OnEvent } from '@nestjs/event-emitter';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model } from 'mongoose';
-import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto';
-import { DomainEvents, OrganizationDeletedPayload, ProjectScopePayload } from '../../common/events';
-import { cursorPaginate } from '../../common/pagination';
-import { presentOne } from '../../common/present';
-import { OrganizationsService } from '../organizations/organizations.service';
-import { PresignUploadDto } from './dto/media.dto';
-import { R2Service } from './r2.service';
-import { MediaAsset, MediaAssetDocument } from './schemas/media-asset.schema';
+import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto.js';
+import { DomainEvents, OrganizationDeletedPayload, ProjectScopePayload } from '../../common/events.js';
+import { cursorPaginate } from '../../common/pagination.js';
+import { presentOne } from '../../common/present.js';
+import { OrganizationsService } from '../organizations/organizations.service.js';
+import { PresignUploadDto } from './dto/media.dto.js';
+import { R2Service } from './r2.service.js';
+import { MediaAsset, MediaAssetDocument } from './schemas/media-asset.schema.js';
 
 const CONTENT_TYPE = /^[\w.+-]+\/[\w.+-]+$/;
 

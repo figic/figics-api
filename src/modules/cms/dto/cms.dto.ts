@@ -12,8 +12,8 @@ import {
   MinLength,
   ValidateNested,
 } from 'class-validator';
-import { CMS_FIELD_TYPES, CmsFieldType, ENTRY_STATUSES, EntryStatus } from '../../../common/enums';
-import { CursorPageQueryDto } from '../../../common/dto/cursor-page.dto';
+import { CMS_FIELD_TYPES, CmsFieldType, ENTRY_STATUSES, EntryStatus } from '../../../common/enums.js';
+import { CursorPageQueryDto } from '../../../common/dto/cursor-page.dto.js';
 
 export class CmsFieldDto {
   @ApiProperty()

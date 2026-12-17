@@ -33,8 +33,8 @@ import {
   LEAD_STATUSES,
   LeadSource,
   LeadStatus,
-} from '../../../common/enums';
-import { CursorPageQueryDto } from '../../../common/dto/cursor-page.dto';
+} from '../../../common/enums.js';
+import { CursorPageQueryDto } from '../../../common/dto/cursor-page.dto.js';
 
 export class StageInputDto {
   @ApiPropertyOptional()

@@ -16,19 +16,19 @@ import {
   CrmFormFieldType,
   LeadSource,
   LeadStatus,
-} from '../../common/enums';
+} from '../../common/enums.js';
 import {
   CmsFormSubmittedPayload,
   DomainEvents,
   OrganizationDeletedPayload,
   ProjectScopePayload,
-} from '../../common/events';
-import { isDuplicateKey } from '../../common/mongo';
-import { cursorPaginate } from '../../common/pagination';
-import { presentOne } from '../../common/present';
-import { assertSlug, slugify } from '../../common/slug';
-import { OrganizationsService } from '../organizations/organizations.service';
-import { ProjectsService } from '../projects/projects.service';
+} from '../../common/events.js';
+import { isDuplicateKey } from '../../common/mongo.js';
+import { cursorPaginate } from '../../common/pagination.js';
+import { presentOne } from '../../common/present.js';
+import { assertSlug, slugify } from '../../common/slug.js';
+import { OrganizationsService } from '../organizations/organizations.service.js';
+import { ProjectsService } from '../projects/projects.service.js';
 import {
   CreateActivityDto,
   CreateContactDto,
@@ -47,7 +47,7 @@ import {
   UpdateFormDto,
   UpdateLeadDto,
   UpdatePipelineDto,
-} from './dto/crm.dto';
+} from './dto/crm.dto.js';
 import {
   ContactSnapshot,
   CrmActivity,
@@ -64,7 +64,7 @@ import {
   CrmPipeline,
   CrmPipelineDocument,
   PipelineStage,
-} from './schemas/crm.schemas';
+} from './schemas/crm.schemas.js';
 
 const OPEN_LEAD_STATUSES: LeadStatus[] = ['new', 'contacted', 'qualified'];
 

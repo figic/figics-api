@@ -1,16 +1,16 @@
 import { Body, Controller, Get, Param, Patch, Post, Query, UseGuards } from '@nestjs/common';
 import { ApiBearerAuth, ApiTags } from '@nestjs/swagger';
-import { PlatformRoles } from '../../common/decorators/access.decorator';
-import { CurrentUser } from '../../common/decorators/current-user.decorator';
-import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto';
-import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard';
-import { PlatformRoleGuard } from '../../common/guards/platform-role.guard';
-import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe';
-import { RequestUser } from '../../common/types';
-import { UpdateModulesDto } from '../organizations/dto/organization.dto';
-import { AssignOrgPlanDto, CreatePlanDto, PlanResponseDto, UpdatePlanDto } from '../organizations/dto/plan.dto';
-import { AdminService } from './admin.service';
-import { UpdatePlatformRoleDto } from './dto/admin.dto';
+import { PlatformRoles } from '../../common/decorators/access.decorator.js';
+import { CurrentUser } from '../../common/decorators/current-user.decorator.js';
+import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto.js';
+import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard.js';
+import { PlatformRoleGuard } from '../../common/guards/platform-role.guard.js';
+import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe.js';
+import { RequestUser } from '../../common/types.js';
+import { UpdateModulesDto } from '../organizations/dto/organization.dto.js';
+import { AssignOrgPlanDto, CreatePlanDto, PlanResponseDto, UpdatePlanDto } from '../organizations/dto/plan.dto.js';
+import { AdminService } from './admin.service.js';
+import { UpdatePlatformRoleDto } from './dto/admin.dto.js';
 
 @ApiTags('admin')
 @ApiBearerAuth()

@@ -1,17 +1,31 @@
-import { readFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { existsSync, readFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { Body, Controller, Get, Header, Headers, Param, Post, Res } from '@nestjs/common';
 import { ApiCreatedResponse, ApiOkResponse, ApiProduces, ApiTags } from '@nestjs/swagger';
 import type { Response } from 'express';
-import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe';
-import { CrmService } from './crm.service';
+import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe.js';
+import { CrmService } from './crm.service.js';
 import {
   PublicFormResponseDto,
   PublicFormSubmitDto,
   PublicWebsiteEventDto,
-} from './dto/crm.dto';
+} from './dto/crm.dto.js';
 
-const embedScript = readFileSync(join(__dirname, 'public', 'embed.js'), 'utf8');
+function readEmbedScript(): string {
+  const candidates = [
+    join(dirname(fileURLToPath(import.meta.url)), 'public', 'embed.js'),
+    join(process.cwd(), 'src', 'modules', 'crm', 'public', 'embed.js'),
+    join(process.cwd(), 'dist', 'modules', 'crm', 'public', 'embed.js'),
+  ];
+  const path = candidates.find((candidate) => existsSync(candidate));
+  if (!path) {
+    throw new Error('CRM embed.js was not found next to the API bundle');
+  }
+  return readFileSync(path, 'utf8');
+}
+
+const embedScript = readEmbedScript();
 
 @ApiTags('public-crm')
 @Controller('public/crm')

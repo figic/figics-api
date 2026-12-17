@@ -1,12 +1,12 @@
 import { forwardRef, Global, Module } from '@nestjs/common';
-import { AdminModule } from '../modules/admin/admin.module';
-import { AuthModule } from '../modules/auth/auth.module';
-import { OrganizationsModule } from '../modules/organizations/organizations.module';
-import { ProjectsModule } from '../modules/projects/projects.module';
-import { JwtAuthGuard } from './guards/jwt-auth.guard';
-import { ModuleEnabledGuard } from './guards/module-enabled.guard';
-import { OrgProjectGuard } from './guards/org-project.guard';
-import { PlatformRoleGuard } from './guards/platform-role.guard';
+import { AdminModule } from '../modules/admin/admin.module.js';
+import { AuthModule } from '../modules/auth/auth.module.js';
+import { OrganizationsModule } from '../modules/organizations/organizations.module.js';
+import { ProjectsModule } from '../modules/projects/projects.module.js';
+import { JwtAuthGuard } from './guards/jwt-auth.guard.js';
+import { ModuleEnabledGuard } from './guards/module-enabled.guard.js';
+import { OrgProjectGuard } from './guards/org-project.guard.js';
+import { PlatformRoleGuard } from './guards/platform-role.guard.js';
 
 @Global()
 @Module({

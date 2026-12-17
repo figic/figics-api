@@ -4,17 +4,17 @@ import {
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
-import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto';
-import { cursorPaginate } from '../../common/pagination';
-import { RequestUser } from '../../common/types';
-import { AuthService } from '../auth/auth.service';
-import { UpdateModulesDto } from '../organizations/dto/organization.dto';
-import { AssignOrgPlanDto, CreatePlanDto, UpdatePlanDto } from '../organizations/dto/plan.dto';
-import { OrganizationsService } from '../organizations/organizations.service';
-import { PlansService } from '../organizations/plans.service';
-import { ProjectsService } from '../projects/projects.service';
-import { UpdatePlatformRoleDto } from './dto/admin.dto';
-import { AuditService } from './audit.service';
+import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto.js';
+import { cursorPaginate } from '../../common/pagination.js';
+import { RequestUser } from '../../common/types.js';
+import { AuthService } from '../auth/auth.service.js';
+import { UpdateModulesDto } from '../organizations/dto/organization.dto.js';
+import { AssignOrgPlanDto, CreatePlanDto, UpdatePlanDto } from '../organizations/dto/plan.dto.js';
+import { OrganizationsService } from '../organizations/organizations.service.js';
+import { PlansService } from '../organizations/plans.service.js';
+import { ProjectsService } from '../projects/projects.service.js';
+import { UpdatePlatformRoleDto } from './dto/admin.dto.js';
+import { AuditService } from './audit.service.js';
 
 @Injectable()
 export class AdminService {

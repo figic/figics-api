@@ -1,8 +1,8 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { HydratedDocument } from 'mongoose';
-import { EnabledModules } from '../../../common/enums';
-import { PERMISSIONS, Permission } from '../../../common/permissions';
-import { EnabledModulesSchema } from './enabled-modules.schema';
+import { EnabledModules } from '../../../common/enums.js';
+import { PERMISSIONS, Permission } from '../../../common/permissions.js';
+import { EnabledModulesSchema } from './enabled-modules.schema.js';
 
 @Schema({ collection: 'plans', timestamps: true })
 export class Plan {

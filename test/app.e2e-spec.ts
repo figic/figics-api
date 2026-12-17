@@ -2,7 +2,7 @@ import { INestApplication } from '@nestjs/common';
 import { Test } from '@nestjs/testing';
 import request from 'supertest';
 import { App } from 'supertest/types';
-import { HealthController } from '../src/health.controller';
+import { HealthController } from '../src/health.controller.js';
 
 describe('Health', () => {
   let app: INestApplication<App>;

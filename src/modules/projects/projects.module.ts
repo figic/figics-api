@@ -1,9 +1,9 @@
 import { forwardRef, Module } from '@nestjs/common';
 import { MongooseModule } from '@nestjs/mongoose';
-import { SecurityModule } from '../../common/security.module';
-import { ProjectsController } from './projects.controller';
-import { ProjectsService } from './projects.service';
-import { Project, ProjectSchema } from './schemas/project.schema';
+import { SecurityModule } from '../../common/security.module.js';
+import { ProjectsController } from './projects.controller.js';
+import { ProjectsService } from './projects.service.js';
+import { Project, ProjectSchema } from './schemas/project.schema.js';
 
 @Module({
   imports: [

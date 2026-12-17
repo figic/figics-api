@@ -1,4 +1,4 @@
-import { Permission } from './permissions';
+import { Permission } from './permissions.js';
 
 export interface RequestUser {
   userId: string;

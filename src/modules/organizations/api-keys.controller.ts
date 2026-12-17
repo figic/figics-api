@@ -1,13 +1,13 @@
 import { Body, Controller, Delete, Get, Param, Post, UseGuards } from '@nestjs/common';
 import { ApiBearerAuth, ApiTags } from '@nestjs/swagger';
-import { RequirePermissions } from '../../common/decorators/access.decorator';
-import { CurrentUser } from '../../common/decorators/current-user.decorator';
-import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard';
-import { OrgProjectGuard } from '../../common/guards/org-project.guard';
-import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe';
-import { RequestUser } from '../../common/types';
-import { ApiKeysService } from './api-keys.service';
-import { ApiKeyResponseDto, CreateApiKeyDto, IssuedApiKeyResponseDto } from './dto/api-key.dto';
+import { RequirePermissions } from '../../common/decorators/access.decorator.js';
+import { CurrentUser } from '../../common/decorators/current-user.decorator.js';
+import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard.js';
+import { OrgProjectGuard } from '../../common/guards/org-project.guard.js';
+import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe.js';
+import { RequestUser } from '../../common/types.js';
+import { ApiKeysService } from './api-keys.service.js';
+import { ApiKeyResponseDto, CreateApiKeyDto, IssuedApiKeyResponseDto } from './dto/api-key.dto.js';
 
 @ApiTags('api-keys')
 @ApiBearerAuth()

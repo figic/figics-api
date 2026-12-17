@@ -1,6 +1,6 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { HydratedDocument, Types } from 'mongoose';
-import { OrgRole } from '../../../common/enums';
+import { OrgRole } from '../../../common/enums.js';
 
 @Schema({ collection: 'org_members', timestamps: true })
 export class OrgMember {

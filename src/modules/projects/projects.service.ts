@@ -6,14 +6,14 @@ import {
 import { EventEmitter2, OnEvent } from '@nestjs/event-emitter';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model } from 'mongoose';
-import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto';
-import { DomainEvents, OrganizationDeletedPayload } from '../../common/events';
-import { isDuplicateKey } from '../../common/mongo';
-import { cursorPaginate } from '../../common/pagination';
-import { presentOne } from '../../common/present';
-import { assertSlug, slugify } from '../../common/slug';
-import { CreateProjectDto, ProjectResponseDto, UpdateProjectDto } from './dto/project.dto';
-import { Project, ProjectDocument } from './schemas/project.schema';
+import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto.js';
+import { DomainEvents, OrganizationDeletedPayload } from '../../common/events.js';
+import { isDuplicateKey } from '../../common/mongo.js';
+import { cursorPaginate } from '../../common/pagination.js';
+import { presentOne } from '../../common/present.js';
+import { assertSlug, slugify } from '../../common/slug.js';
+import { CreateProjectDto, ProjectResponseDto, UpdateProjectDto } from './dto/project.dto.js';
+import { Project, ProjectDocument } from './schemas/project.schema.js';
 
 @Injectable()
 export class ProjectsService {

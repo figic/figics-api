@@ -1,5 +1,5 @@
 import { createParamDecorator, ExecutionContext } from '@nestjs/common';
-import { AuthRequest, OrgRequestContext } from '../../common/types';
+import { AuthRequest, OrgRequestContext } from '../../common/types.js';
 
 export const OrgContext = createParamDecorator(
   (_data: unknown, ctx: ExecutionContext): OrgRequestContext => {

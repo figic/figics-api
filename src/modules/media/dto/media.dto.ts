@@ -1,6 +1,6 @@
 import { ApiProperty } from '@nestjs/swagger';
 import { IsIn, IsInt, IsString, Max, MaxLength, Min } from 'class-validator';
-import { MEDIA_MODULES, MediaModule } from '../../../common/enums';
+import { MEDIA_MODULES, MediaModule } from '../../../common/enums.js';
 
 export class PresignUploadDto {
   @ApiProperty({ example: 'hero.png' })

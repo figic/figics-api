@@ -1,11 +1,11 @@
 import { forwardRef, Module } from '@nestjs/common';
 import { MongooseModule } from '@nestjs/mongoose';
-import { SecurityModule } from '../../common/security.module';
-import { OrganizationsModule } from '../organizations/organizations.module';
-import { ProjectsModule } from '../projects/projects.module';
-import { CrmPublicController } from './crm-public.controller';
-import { CrmController } from './crm.controller';
-import { CrmService } from './crm.service';
+import { SecurityModule } from '../../common/security.module.js';
+import { OrganizationsModule } from '../organizations/organizations.module.js';
+import { ProjectsModule } from '../projects/projects.module.js';
+import { CrmPublicController } from './crm-public.controller.js';
+import { CrmController } from './crm.controller.js';
+import { CrmService } from './crm.service.js';
 import {
   CrmActivity,
   CrmActivitySchema,
@@ -19,7 +19,7 @@ import {
   CrmLeadSchema,
   CrmPipeline,
   CrmPipelineSchema,
-} from './schemas/crm.schemas';
+} from './schemas/crm.schemas.js';
 
 @Module({
   imports: [

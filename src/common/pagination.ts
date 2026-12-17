@@ -1,6 +1,6 @@
 import { BadRequestException } from '@nestjs/common';
 import { Types } from 'mongoose';
-import { CursorPageQueryDto } from './dto/cursor-page.dto';
+import { CursorPageQueryDto } from './dto/cursor-page.dto.js';
 
 interface PaginatableModel {
   find(filter: object): {

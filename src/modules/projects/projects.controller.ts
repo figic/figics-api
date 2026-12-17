@@ -10,15 +10,15 @@ import {
   UseGuards,
 } from '@nestjs/common';
 import { ApiBearerAuth, ApiTags } from '@nestjs/swagger';
-import { RequirePermissions } from '../../common/decorators/access.decorator';
-import { CurrentUser } from '../../common/decorators/current-user.decorator';
-import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto';
-import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard';
-import { OrgProjectGuard } from '../../common/guards/org-project.guard';
-import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe';
-import { RequestUser } from '../../common/types';
-import { CreateProjectDto, UpdateProjectDto } from './dto/project.dto';
-import { ProjectsService } from './projects.service';
+import { RequirePermissions } from '../../common/decorators/access.decorator.js';
+import { CurrentUser } from '../../common/decorators/current-user.decorator.js';
+import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto.js';
+import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard.js';
+import { OrgProjectGuard } from '../../common/guards/org-project.guard.js';
+import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe.js';
+import { RequestUser } from '../../common/types.js';
+import { CreateProjectDto, UpdateProjectDto } from './dto/project.dto.js';
+import { ProjectsService } from './projects.service.js';
 
 @ApiTags('projects')
 @ApiBearerAuth()

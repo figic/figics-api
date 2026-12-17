@@ -8,8 +8,8 @@ import {
   MaxLength,
   MinLength,
 } from 'class-validator';
-import { ORG_ROLES, OrgRole } from '../../../common/enums';
-import { PERMISSIONS } from '../../../common/permissions';
+import { ORG_ROLES, OrgRole } from '../../../common/enums.js';
+import { PERMISSIONS } from '../../../common/permissions.js';
 
 export class CreateOrganizationDto {
   @ApiProperty({ example: 'Northwind Studio' })

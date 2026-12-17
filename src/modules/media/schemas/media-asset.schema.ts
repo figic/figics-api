@@ -1,7 +1,7 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { HydratedDocument, Types } from 'mongoose';
-import { MediaModule, MediaStatus } from '../../../common/enums';
-import { enforceTenantScope } from '../../../common/plugins/tenant.plugin';
+import { MediaModule, MediaStatus } from '../../../common/enums.js';
+import { enforceTenantScope } from '../../../common/plugins/tenant.plugin.js';
 
 @Schema({ collection: 'media_assets', timestamps: true })
 export class MediaAsset {

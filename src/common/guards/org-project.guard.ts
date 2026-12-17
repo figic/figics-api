@@ -13,12 +13,12 @@ import { Types } from 'mongoose';
 import {
   PERMISSIONS_KEY,
   ORG_ROLES_KEY,
-} from '../decorators/access.decorator';
-import { OrgRole } from '../enums';
-import { Permission, roleAllows } from '../permissions';
-import { AuthRequest } from '../types';
-import { OrganizationsService } from '../../modules/organizations/organizations.service';
-import { ProjectsService } from '../../modules/projects/projects.service';
+} from '../decorators/access.decorator.js';
+import { OrgRole } from '../enums.js';
+import { Permission, roleAllows } from '../permissions.js';
+import { AuthRequest } from '../types.js';
+import { OrganizationsService } from '../../modules/organizations/organizations.service.js';
+import { ProjectsService } from '../../modules/projects/projects.service.js';
 
 @Injectable()
 export class OrgProjectGuard implements CanActivate {

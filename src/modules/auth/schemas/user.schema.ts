@@ -1,6 +1,6 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { HydratedDocument } from 'mongoose';
-import { PlatformRole } from '../../../common/enums';
+import { PlatformRole } from '../../../common/enums.js';
 
 @Schema({ collection: 'users', timestamps: true })
 export class User {

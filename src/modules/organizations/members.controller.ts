@@ -9,14 +9,14 @@ import {
   UseGuards,
 } from '@nestjs/common';
 import { ApiBearerAuth, ApiTags } from '@nestjs/swagger';
-import { RequirePermissions } from '../../common/decorators/access.decorator';
-import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard';
-import { OrgProjectGuard } from '../../common/guards/org-project.guard';
-import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe';
-import { AuthRequest } from '../../common/types';
-import { InviteMemberDto, UpdateMemberDto } from './dto/organization.dto';
-import { OrgContext } from './org-context.decorator';
-import { OrganizationsService } from './organizations.service';
+import { RequirePermissions } from '../../common/decorators/access.decorator.js';
+import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard.js';
+import { OrgProjectGuard } from '../../common/guards/org-project.guard.js';
+import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe.js';
+import { AuthRequest } from '../../common/types.js';
+import { InviteMemberDto, UpdateMemberDto } from './dto/organization.dto.js';
+import { OrgContext } from './org-context.decorator.js';
+import { OrganizationsService } from './organizations.service.js';
 
 @ApiTags('members')
 @ApiBearerAuth()

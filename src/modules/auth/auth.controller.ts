@@ -1,10 +1,10 @@
 import { Body, Controller, Get, HttpCode, Post, UseGuards } from '@nestjs/common';
 import { ApiBearerAuth, ApiTags } from '@nestjs/swagger';
-import { CurrentUser } from '../../common/decorators/current-user.decorator';
-import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard';
-import { RequestUser } from '../../common/types';
-import { AuthService } from './auth.service';
-import { AuthResponseDto, LoginDto, SignupDto, UserResponseDto } from './dto/auth.dto';
+import { CurrentUser } from '../../common/decorators/current-user.decorator.js';
+import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard.js';
+import { RequestUser } from '../../common/types.js';
+import { AuthService } from './auth.service.js';
+import { AuthResponseDto, LoginDto, SignupDto, UserResponseDto } from './dto/auth.dto.js';
 
 @ApiTags('auth')
 @Controller('auth')

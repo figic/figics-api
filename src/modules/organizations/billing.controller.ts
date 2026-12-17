@@ -1,11 +1,11 @@
 import { Controller, Get, Param, Query, UseGuards } from '@nestjs/common';
 import { ApiBearerAuth, ApiTags } from '@nestjs/swagger';
-import { RequirePermissions } from '../../common/decorators/access.decorator';
-import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto';
-import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard';
-import { OrgProjectGuard } from '../../common/guards/org-project.guard';
-import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe';
-import { OrganizationsService } from './organizations.service';
+import { RequirePermissions } from '../../common/decorators/access.decorator.js';
+import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto.js';
+import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard.js';
+import { OrgProjectGuard } from '../../common/guards/org-project.guard.js';
+import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe.js';
+import { OrganizationsService } from './organizations.service.js';
 
 @ApiTags('billing')
 @ApiBearerAuth()

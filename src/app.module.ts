@@ -2,15 +2,15 @@ import { Module } from '@nestjs/common';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { EventEmitterModule } from '@nestjs/event-emitter';
 import { MongooseModule } from '@nestjs/mongoose';
-import { SecurityModule } from './common/security.module';
-import { HealthController } from './health.controller';
-import { AdminModule } from './modules/admin/admin.module';
-import { AuthModule } from './modules/auth/auth.module';
-import { CmsModule } from './modules/cms/cms.module';
-import { CrmModule } from './modules/crm/crm.module';
-import { MediaModule } from './modules/media/media.module';
-import { OrganizationsModule } from './modules/organizations/organizations.module';
-import { ProjectsModule } from './modules/projects/projects.module';
+import { SecurityModule } from './common/security.module.js';
+import { HealthController } from './health.controller.js';
+import { AdminModule } from './modules/admin/admin.module.js';
+import { AuthModule } from './modules/auth/auth.module.js';
+import { CmsModule } from './modules/cms/cms.module.js';
+import { CrmModule } from './modules/crm/crm.module.js';
+import { MediaModule } from './modules/media/media.module.js';
+import { OrganizationsModule } from './modules/organizations/organizations.module.js';
+import { ProjectsModule } from './modules/projects/projects.module.js';
 
 @Module({
   imports: [

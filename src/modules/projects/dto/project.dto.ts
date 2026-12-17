@@ -1,6 +1,6 @@
 import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
 import { IsIn, IsOptional, IsString, MaxLength, MinLength } from 'class-validator';
-import { PROJECT_STATUSES, ProjectStatus } from '../../../common/enums';
+import { PROJECT_STATUSES, ProjectStatus } from '../../../common/enums.js';
 
 export class CreateProjectDto {
   @ApiProperty({ example: 'Website' })

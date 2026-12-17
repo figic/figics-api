@@ -1,4 +1,4 @@
-import { API_KEY_SCOPES, PERMISSIONS, roleAllows } from './permissions';
+import { API_KEY_SCOPES, PERMISSIONS, roleAllows } from './permissions.js';
 
 describe('organization permissions', () => {
   it('gives superAdmin org deletion and billing transfer', () => {

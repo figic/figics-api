@@ -2,9 +2,9 @@ import { ExecutionContext, Injectable, UnauthorizedException } from '@nestjs/com
 import { Reflector } from '@nestjs/core';
 import { AuthGuard } from '@nestjs/passport';
 import { firstValueFrom, isObservable } from 'rxjs';
-import { IS_PUBLIC_KEY } from '../decorators/access.decorator';
-import { ApiKeysService } from '../../modules/organizations/api-keys.service';
-import { AuthRequest } from '../types';
+import { IS_PUBLIC_KEY } from '../decorators/access.decorator.js';
+import { ApiKeysService } from '../../modules/organizations/api-keys.service.js';
+import { AuthRequest } from '../types.js';
 
 @Injectable()
 export class JwtAuthGuard extends AuthGuard('jwt') {

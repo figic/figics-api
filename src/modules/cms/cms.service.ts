@@ -12,13 +12,13 @@ import {
   DomainEvents,
   OrganizationDeletedPayload,
   ProjectScopePayload,
-} from '../../common/events';
-import { isDuplicateKey } from '../../common/mongo';
-import { cursorPaginate } from '../../common/pagination';
-import { presentOne } from '../../common/present';
-import { assertSlug, slugify } from '../../common/slug';
-import { OrganizationsService } from '../organizations/organizations.service';
-import { ProjectsService } from '../projects/projects.service';
+} from '../../common/events.js';
+import { isDuplicateKey } from '../../common/mongo.js';
+import { cursorPaginate } from '../../common/pagination.js';
+import { presentOne } from '../../common/present.js';
+import { assertSlug, slugify } from '../../common/slug.js';
+import { OrganizationsService } from '../organizations/organizations.service.js';
+import { ProjectsService } from '../projects/projects.service.js';
 import {
   CmsFieldDto,
   CreateEntryDto,
@@ -27,7 +27,7 @@ import {
   ListEntriesQueryDto,
   UpdateEntryDto,
   UpdateModelDto,
-} from './dto/cms.dto';
+} from './dto/cms.dto.js';
 import {
   CmsEntry,
   CmsEntryDocument,
@@ -36,7 +36,7 @@ import {
   CmsModelDocument,
   CmsRevision,
   CmsRevisionDocument,
-} from './schemas/cms.schemas';
+} from './schemas/cms.schemas.js';
 
 const FIELD_KEY = /^[a-z][a-z0-9_]*$/;
 

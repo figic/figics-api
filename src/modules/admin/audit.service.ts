@@ -1,7 +1,7 @@
 import { Injectable } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model } from 'mongoose';
-import { PlatformAuditLog, PlatformAuditLogDocument } from './schemas/platform-audit-log.schema';
+import { PlatformAuditLog, PlatformAuditLogDocument } from './schemas/platform-audit-log.schema.js';
 
 export interface AuditRecord {
   actorUserId: string;

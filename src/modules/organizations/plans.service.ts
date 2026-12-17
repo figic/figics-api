@@ -7,14 +7,14 @@ import {
 } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model } from 'mongoose';
-import { DEFAULT_ENABLED_MODULES, EnabledModules, readEnabledModules } from '../../common/enums';
-import { isDuplicateKey } from '../../common/mongo';
-import { knownPermissions, normalizeAllowlist } from '../../common/plans';
-import { PERMISSIONS, Permission } from '../../common/permissions';
-import { assertSlug, slugify } from '../../common/slug';
-import { CreatePlanDto, UpdatePlanDto } from './dto/plan.dto';
-import { Organization, OrganizationDocument } from './schemas/organization.schema';
-import { Plan, PlanDocument } from './schemas/plan.schema';
+import { DEFAULT_ENABLED_MODULES, EnabledModules, readEnabledModules } from '../../common/enums.js';
+import { isDuplicateKey } from '../../common/mongo.js';
+import { knownPermissions, normalizeAllowlist } from '../../common/plans.js';
+import { PERMISSIONS, Permission } from '../../common/permissions.js';
+import { assertSlug, slugify } from '../../common/slug.js';
+import { CreatePlanDto, UpdatePlanDto } from './dto/plan.dto.js';
+import { Organization, OrganizationDocument } from './schemas/organization.schema.js';
+import { Plan, PlanDocument } from './schemas/plan.schema.js';
 
 export interface PlanView {
   id: string;

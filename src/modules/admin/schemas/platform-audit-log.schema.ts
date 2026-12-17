@@ -1,6 +1,6 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { HydratedDocument, Types } from 'mongoose';
-import { immutablePlugin } from '../../../common/plugins/tenant.plugin';
+import { immutablePlugin } from '../../../common/plugins/tenant.plugin.js';
 
 @Schema({ collection: 'platform_audit_logs', timestamps: { createdAt: true, updatedAt: false } })
 export class PlatformAuditLog {

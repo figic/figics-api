@@ -5,9 +5,9 @@ import {
   Injectable,
 } from '@nestjs/common';
 import { Reflector } from '@nestjs/core';
-import { MODULE_KEY } from '../decorators/access.decorator';
-import { ModuleKey } from '../enums';
-import { AuthRequest } from '../types';
+import { MODULE_KEY } from '../decorators/access.decorator.js';
+import { ModuleKey } from '../enums.js';
+import { AuthRequest } from '../types.js';
 
 @Injectable()
 export class ModuleEnabledGuard implements CanActivate {

@@ -15,14 +15,14 @@ import {
   ApiOkResponse,
   ApiTags,
 } from '@nestjs/swagger';
-import { RequireModule, RequirePermissions } from '../../common/decorators/access.decorator';
-import { CurrentUser } from '../../common/decorators/current-user.decorator';
-import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard';
-import { ModuleEnabledGuard } from '../../common/guards/module-enabled.guard';
-import { OrgProjectGuard } from '../../common/guards/org-project.guard';
-import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe';
-import { RequestUser } from '../../common/types';
-import { CrmService } from './crm.service';
+import { RequireModule, RequirePermissions } from '../../common/decorators/access.decorator.js';
+import { CurrentUser } from '../../common/decorators/current-user.decorator.js';
+import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard.js';
+import { ModuleEnabledGuard } from '../../common/guards/module-enabled.guard.js';
+import { OrgProjectGuard } from '../../common/guards/org-project.guard.js';
+import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe.js';
+import { RequestUser } from '../../common/types.js';
+import { CrmService } from './crm.service.js';
 import {
   ActivityPageDto,
   ActivityResponseDto,
@@ -53,7 +53,7 @@ import {
   UpdateFormDto,
   UpdateLeadDto,
   UpdatePipelineDto,
-} from './dto/crm.dto';
+} from './dto/crm.dto.js';
 
 @ApiTags('crm')
 @ApiBearerAuth()

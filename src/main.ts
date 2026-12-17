@@ -2,9 +2,12 @@ import { ValidationPipe, VersioningType } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { NestFactory } from '@nestjs/core';
 import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
+import cors from 'cors';
+import type { NextFunction, Request, Response } from 'express';
 import helmet from 'helmet';
-import { AppModule } from './app.module';
-import { AllExceptionsFilter } from './common/filters/all-exceptions.filter';
+import { AppModule } from './app.module.js';
+import { isPublicBrowserPath } from './common/cors-policy.js';
+import { AllExceptionsFilter } from './common/filters/all-exceptions.filter.js';
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
@@ -15,22 +18,30 @@ async function bootstrap() {
     }
   }
 
-  app.use(helmet({ contentSecurityPolicy: false }));
+  app.use(
+    helmet({
+      contentSecurityPolicy: false,
+      crossOriginResourcePolicy: { policy: 'cross-origin' },
+    }),
+  );
   const origins = config
     .getOrThrow<string>('CORS_ORIGINS')
     .split(',')
     .map((origin) => origin.trim())
     .filter(Boolean);
-  app.enableCors({
-    origin: (origin: string | undefined, callback: (error: Error | null, allow?: boolean) => void) => {
-      if (!origin || origins.includes(origin)) {
-        callback(null, true);
-        return;
-      }
-      // Public CRM embeds may call from any site; route handlers still enforce allowedOrigins.
-      callback(null, true);
+  const dashboardCors = cors({
+    origin(origin, callback) {
+      callback(null, !origin || origins.includes(origin));
     },
     credentials: true,
+  });
+  const publicCors = cors({ origin: true });
+  app.use((req: Request, res: Response, next: NextFunction) => {
+    if (isPublicBrowserPath(req.path)) {
+      publicCors(req, res, next);
+      return;
+    }
+    dashboardCors(req, res, next);
   });
   app.useGlobalPipes(
     new ValidationPipe({

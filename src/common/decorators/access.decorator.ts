@@ -1,6 +1,6 @@
 import { SetMetadata } from '@nestjs/common';
-import { OrgRole, PlatformRole } from '../enums';
-import { Permission } from '../permissions';
+import { OrgRole, PlatformRole } from '../enums.js';
+import { Permission } from '../permissions.js';
 
 export const IS_PUBLIC_KEY = 'isPublic';
 export const Public = () => SetMetadata(IS_PUBLIC_KEY, true);

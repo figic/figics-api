@@ -1,5 +1,5 @@
 import { BadRequestException } from '@nestjs/common';
-import { PERMISSIONS, Permission } from './permissions';
+import { PERMISSIONS, Permission } from './permissions.js';
 
 const PERMISSION_SET = new Set<string>(PERMISSIONS);
 

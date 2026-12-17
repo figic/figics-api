@@ -1,8 +1,8 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { HydratedDocument, Types } from 'mongoose';
-import { EnabledModules } from '../../../common/enums';
-import { PERMISSIONS, Permission } from '../../../common/permissions';
-import { EnabledModulesSchema } from './enabled-modules.schema';
+import { EnabledModules } from '../../../common/enums.js';
+import { PERMISSIONS, Permission } from '../../../common/permissions.js';
+import { EnabledModulesSchema } from './enabled-modules.schema.js';
 
 @Schema({ _id: false })
 export class OrganizationPlan {

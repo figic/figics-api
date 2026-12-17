@@ -8,13 +8,13 @@ import { JwtService } from '@nestjs/jwt';
 import { InjectModel } from '@nestjs/mongoose';
 import bcrypt from 'bcrypt';
 import { Model } from 'mongoose';
-import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto';
-import { PlatformRole } from '../../common/enums';
-import { isDuplicateKey } from '../../common/mongo';
-import { cursorPaginate, CursorPage } from '../../common/pagination';
-import { presentOne } from '../../common/present';
-import { AuthResponseDto, LoginDto, SignupDto, UserResponseDto } from './dto/auth.dto';
-import { User, UserDocument } from './schemas/user.schema';
+import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto.js';
+import { PlatformRole } from '../../common/enums.js';
+import { isDuplicateKey } from '../../common/mongo.js';
+import { cursorPaginate, CursorPage } from '../../common/pagination.js';
+import { presentOne } from '../../common/present.js';
+import { AuthResponseDto, LoginDto, SignupDto, UserResponseDto } from './dto/auth.dto.js';
+import { User, UserDocument } from './schemas/user.schema.js';
 
 @Injectable()
 export class AuthService {

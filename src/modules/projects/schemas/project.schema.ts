@@ -1,6 +1,6 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { HydratedDocument, Types } from 'mongoose';
-import { ProjectStatus } from '../../../common/enums';
+import { ProjectStatus } from '../../../common/enums.js';
 
 @Schema({ collection: 'projects', timestamps: true })
 export class Project {

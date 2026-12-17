@@ -1,6 +1,6 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { HydratedDocument, Types } from 'mongoose';
-import { API_KEY_SCOPES, ApiKeyScope } from '../../../common/permissions';
+import { API_KEY_SCOPES, ApiKeyScope } from '../../../common/permissions.js';
 
 @Schema({ collection: 'api_keys', timestamps: true })
 export class ApiKey {

@@ -1,7 +1,7 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { HydratedDocument, Types } from 'mongoose';
-import { CmsFieldType, EntryStatus } from '../../../common/enums';
-import { enforceTenantScope } from '../../../common/plugins/tenant.plugin';
+import { CmsFieldType, EntryStatus } from '../../../common/enums.js';
+import { enforceTenantScope } from '../../../common/plugins/tenant.plugin.js';
 
 @Schema({ _id: false })
 export class CmsField {

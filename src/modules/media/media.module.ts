@@ -1,11 +1,11 @@
 import { forwardRef, Module } from '@nestjs/common';
 import { MongooseModule } from '@nestjs/mongoose';
-import { SecurityModule } from '../../common/security.module';
-import { OrganizationsModule } from '../organizations/organizations.module';
-import { MediaController } from './media.controller';
-import { MediaService } from './media.service';
-import { R2Service } from './r2.service';
-import { MediaAsset, MediaAssetSchema } from './schemas/media-asset.schema';
+import { SecurityModule } from '../../common/security.module.js';
+import { OrganizationsModule } from '../organizations/organizations.module.js';
+import { MediaController } from './media.controller.js';
+import { MediaService } from './media.service.js';
+import { R2Service } from './r2.service.js';
+import { MediaAsset, MediaAssetSchema } from './schemas/media-asset.schema.js';
 
 @Module({
   imports: [

@@ -1,4 +1,4 @@
-import { OrgRole } from './enums';
+import { OrgRole } from './enums.js';
 
 export const PERMISSIONS = [
   'org:read',

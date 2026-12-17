@@ -1,7 +1,7 @@
 import { Body, Controller, Get, Param, Post, Query } from '@nestjs/common';
 import { ApiTags } from '@nestjs/swagger';
-import { CmsService } from './cms.service';
-import { FormSubmissionDto, ListEntriesQueryDto } from './dto/cms.dto';
+import { CmsService } from './cms.service.js';
+import { FormSubmissionDto, ListEntriesQueryDto } from './dto/cms.dto.js';
 
 @ApiTags('public-cms')
 @Controller('public/cms')

@@ -9,19 +9,19 @@ import {
   UseGuards,
 } from '@nestjs/common';
 import { ApiBearerAuth, ApiTags } from '@nestjs/swagger';
-import { RequirePermissions } from '../../common/decorators/access.decorator';
-import { CurrentUser } from '../../common/decorators/current-user.decorator';
-import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard';
-import { OrgProjectGuard } from '../../common/guards/org-project.guard';
-import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe';
-import { AuthRequest, RequestUser } from '../../common/types';
-import { OrgContext } from './org-context.decorator';
+import { RequirePermissions } from '../../common/decorators/access.decorator.js';
+import { CurrentUser } from '../../common/decorators/current-user.decorator.js';
+import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard.js';
+import { OrgProjectGuard } from '../../common/guards/org-project.guard.js';
+import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe.js';
+import { AuthRequest, RequestUser } from '../../common/types.js';
+import { OrgContext } from './org-context.decorator.js';
 import {
   CreateOrganizationDto,
   OrganizationResponseDto,
   UpdateOrganizationDto,
-} from './dto/organization.dto';
-import { OrganizationsService } from './organizations.service';
+} from './dto/organization.dto.js';
+import { OrganizationsService } from './organizations.service.js';
 
 @ApiTags('organizations')
 @ApiBearerAuth()

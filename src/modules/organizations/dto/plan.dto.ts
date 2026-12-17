@@ -14,7 +14,7 @@ import {
   ValidateIf,
   ValidateNested,
 } from 'class-validator';
-import { PERMISSIONS, Permission } from '../../../common/permissions';
+import { PERMISSIONS, Permission } from '../../../common/permissions.js';
 
 export class EnabledModulesDto {
   @ApiPropertyOptional()

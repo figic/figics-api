@@ -10,7 +10,7 @@ import {
   MaxLength,
   MinLength,
 } from 'class-validator';
-import { API_KEY_SCOPES, ApiKeyScope } from '../../../common/permissions';
+import { API_KEY_SCOPES, ApiKeyScope } from '../../../common/permissions.js';
 
 export class CreateApiKeyDto {
   @ApiProperty({ example: 'Website forms' })

@@ -8,34 +8,34 @@ import {
 import { EventEmitter2 } from '@nestjs/event-emitter';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model, Types } from 'mongoose';
-import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto';
+import { CursorPageQueryDto } from '../../common/dto/cursor-page.dto.js';
 import {
   DEFAULT_ENABLED_MODULES,
   EnabledModules,
   OrgRole,
   readEnabledModules,
-} from '../../common/enums';
-import { DomainEvents } from '../../common/events';
-import { isDuplicateKey } from '../../common/mongo';
-import { cursorPaginate } from '../../common/pagination';
-import { presentOne } from '../../common/present';
-import { ADMIN_INVITE_ROLES } from '../../common/permissions';
-import { assertSlug, slugify } from '../../common/slug';
-import { OrgPlanView, OrgRequestContext } from '../../common/types';
-import { AuthService } from '../auth/auth.service';
+} from '../../common/enums.js';
+import { DomainEvents } from '../../common/events.js';
+import { isDuplicateKey } from '../../common/mongo.js';
+import { cursorPaginate } from '../../common/pagination.js';
+import { presentOne } from '../../common/present.js';
+import { ADMIN_INVITE_ROLES } from '../../common/permissions.js';
+import { assertSlug, slugify } from '../../common/slug.js';
+import { OrgPlanView, OrgRequestContext } from '../../common/types.js';
+import { AuthService } from '../auth/auth.service.js';
 import {
   CreateOrganizationDto,
   InviteMemberDto,
   UpdateMemberDto,
   UpdateModulesDto,
   UpdateOrganizationDto,
-} from './dto/organization.dto';
-import { AssignOrgPlanDto } from './dto/plan.dto';
-import { ApiKey, ApiKeyDocument } from './schemas/api-key.schema';
-import { Organization, OrganizationDocument } from './schemas/organization.schema';
-import { OrgInvoice, OrgInvoiceDocument } from './schemas/org-invoice.schema';
-import { OrgMember, OrgMemberDocument } from './schemas/org-member.schema';
-import { PlanView, PlansService } from './plans.service';
+} from './dto/organization.dto.js';
+import { AssignOrgPlanDto } from './dto/plan.dto.js';
+import { ApiKey, ApiKeyDocument } from './schemas/api-key.schema.js';
+import { Organization, OrganizationDocument } from './schemas/organization.schema.js';
+import { OrgInvoice, OrgInvoiceDocument } from './schemas/org-invoice.schema.js';
+import { OrgMember, OrgMemberDocument } from './schemas/org-member.schema.js';
+import { PlanView, PlansService } from './plans.service.js';
 
 @Injectable()
 export class OrganizationsService {

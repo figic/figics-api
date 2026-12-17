@@ -9,13 +9,13 @@ import {
 import { InjectModel } from '@nestjs/mongoose';
 import { createHash, randomBytes, timingSafeEqual } from 'node:crypto';
 import { Model } from 'mongoose';
-import { isDuplicateKey } from '../../common/mongo';
-import { API_KEY_SCOPES, ApiKeyScope, Permission } from '../../common/permissions';
-import { ApiKeyPrincipal } from '../../common/types';
-import { CreateApiKeyDto } from './dto/api-key.dto';
-import { ApiKey, ApiKeyDocument } from './schemas/api-key.schema';
-import { Organization, OrganizationDocument } from './schemas/organization.schema';
-import { PlansService } from './plans.service';
+import { isDuplicateKey } from '../../common/mongo.js';
+import { API_KEY_SCOPES, ApiKeyScope, Permission } from '../../common/permissions.js';
+import { ApiKeyPrincipal } from '../../common/types.js';
+import { CreateApiKeyDto } from './dto/api-key.dto.js';
+import { ApiKey, ApiKeyDocument } from './schemas/api-key.schema.js';
+import { Organization, OrganizationDocument } from './schemas/organization.schema.js';
+import { PlansService } from './plans.service.js';
 
 export interface ApiKeyView {
   id: string;

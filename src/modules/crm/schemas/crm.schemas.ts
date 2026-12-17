@@ -9,8 +9,8 @@ import {
   CrmFormStyleType,
   LeadSource,
   LeadStatus,
-} from '../../../common/enums';
-import { enforceTenantScope } from '../../../common/plugins/tenant.plugin';
+} from '../../../common/enums.js';
+import { enforceTenantScope } from '../../../common/plugins/tenant.plugin.js';
 
 @Schema({ _id: false })
 export class PipelineStage {

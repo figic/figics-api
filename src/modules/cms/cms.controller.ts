@@ -10,21 +10,21 @@ import {
   UseGuards,
 } from '@nestjs/common';
 import { ApiBearerAuth, ApiTags } from '@nestjs/swagger';
-import { RequireModule, RequirePermissions } from '../../common/decorators/access.decorator';
-import { CurrentUser } from '../../common/decorators/current-user.decorator';
-import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard';
-import { ModuleEnabledGuard } from '../../common/guards/module-enabled.guard';
-import { OrgProjectGuard } from '../../common/guards/org-project.guard';
-import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe';
-import { RequestUser } from '../../common/types';
-import { CmsService } from './cms.service';
+import { RequireModule, RequirePermissions } from '../../common/decorators/access.decorator.js';
+import { CurrentUser } from '../../common/decorators/current-user.decorator.js';
+import { JwtAuthGuard } from '../../common/guards/jwt-auth.guard.js';
+import { ModuleEnabledGuard } from '../../common/guards/module-enabled.guard.js';
+import { OrgProjectGuard } from '../../common/guards/org-project.guard.js';
+import { ParseObjectIdPipe } from '../../common/pipes/parse-object-id.pipe.js';
+import { RequestUser } from '../../common/types.js';
+import { CmsService } from './cms.service.js';
 import {
   CreateEntryDto,
   CreateModelDto,
   ListEntriesQueryDto,
   UpdateEntryDto,
   UpdateModelDto,
-} from './dto/cms.dto';
+} from './dto/cms.dto.js';
 
 @ApiTags('cms')
 @ApiBearerAuth()

@@ -4,15 +4,6 @@
   "sourceRoot": "src",
   "compilerOptions": {
     "deleteOutDir": true,
-    "assets": [{ "include": "modules/crm/public/**/*", "watchAssets": true }],
-    "plugins": [
-      {
-        "name": "@nestjs/swagger",
-        "options": {
-          "classValidatorShim": true,
-          "introspectComments": false
-        }
-      }
-    ]
+    "assets": [{ "include": "modules/crm/public/**/*", "watchAssets": true }]
   }
 }

@@ -1,19 +1,19 @@
 import { forwardRef, Module } from '@nestjs/common';
 import { MongooseModule } from '@nestjs/mongoose';
-import { SecurityModule } from '../../common/security.module';
-import { AuthModule } from '../auth/auth.module';
-import { BillingController } from './billing.controller';
-import { MembersController } from './members.controller';
-import { OrganizationsController } from './organizations.controller';
-import { ApiKeysController } from './api-keys.controller';
-import { ApiKeysService } from './api-keys.service';
-import { OrganizationsService } from './organizations.service';
-import { PlansService } from './plans.service';
-import { ApiKey, ApiKeySchema } from './schemas/api-key.schema';
-import { OrgInvoice, OrgInvoiceSchema } from './schemas/org-invoice.schema';
-import { OrgMember, OrgMemberSchema } from './schemas/org-member.schema';
-import { Organization, OrganizationSchema } from './schemas/organization.schema';
-import { Plan, PlanSchema } from './schemas/plan.schema';
+import { SecurityModule } from '../../common/security.module.js';
+import { AuthModule } from '../auth/auth.module.js';
+import { BillingController } from './billing.controller.js';
+import { MembersController } from './members.controller.js';
+import { OrganizationsController } from './organizations.controller.js';
+import { ApiKeysController } from './api-keys.controller.js';
+import { ApiKeysService } from './api-keys.service.js';
+import { OrganizationsService } from './organizations.service.js';
+import { PlansService } from './plans.service.js';
+import { ApiKey, ApiKeySchema } from './schemas/api-key.schema.js';
+import { OrgInvoice, OrgInvoiceSchema } from './schemas/org-invoice.schema.js';
+import { OrgMember, OrgMemberSchema } from './schemas/org-member.schema.js';
+import { Organization, OrganizationSchema } from './schemas/organization.schema.js';
+import { Plan, PlanSchema } from './schemas/plan.schema.js';
 
 @Module({
   imports: [

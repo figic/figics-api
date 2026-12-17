@@ -1,6 +1,6 @@
 import { BadRequestException } from '@nestjs/common';
 import { Types } from 'mongoose';
-import { decodeCursor, encodeCursor } from './pagination';
+import { decodeCursor, encodeCursor } from './pagination.js';
 
 describe('cursor pagination', () => {
   it('round-trips a createdAt and id cursor', () => {

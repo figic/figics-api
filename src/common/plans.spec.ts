@@ -1,4 +1,4 @@
-import { knownPermissions, normalizeAllowlist } from './plans';
+import { knownPermissions, normalizeAllowlist } from './plans.js';
 
 describe('plan allowlists', () => {
   it('keeps the first copy of each known permission', () => {

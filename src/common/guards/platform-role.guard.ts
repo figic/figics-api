@@ -5,9 +5,9 @@ import {
   Injectable,
 } from '@nestjs/common';
 import { Reflector } from '@nestjs/core';
-import { PLATFORM_ROLES_KEY } from '../decorators/access.decorator';
-import { AuthRequest } from '../types';
-import { AuditService } from '../../modules/admin/audit.service';
+import { PLATFORM_ROLES_KEY } from '../decorators/access.decorator.js';
+import { AuthRequest } from '../types.js';
+import { AuditService } from '../../modules/admin/audit.service.js';
 
 @Injectable()
 export class PlatformRoleGuard implements CanActivate {

@@ -1,11 +1,11 @@
 import { forwardRef, Module } from '@nestjs/common';
 import { MongooseModule } from '@nestjs/mongoose';
-import { SecurityModule } from '../../common/security.module';
-import { OrganizationsModule } from '../organizations/organizations.module';
-import { ProjectsModule } from '../projects/projects.module';
-import { CmsPublicController } from './cms-public.controller';
-import { CmsController } from './cms.controller';
-import { CmsService } from './cms.service';
+import { SecurityModule } from '../../common/security.module.js';
+import { OrganizationsModule } from '../organizations/organizations.module.js';
+import { ProjectsModule } from '../projects/projects.module.js';
+import { CmsPublicController } from './cms-public.controller.js';
+import { CmsController } from './cms.controller.js';
+import { CmsService } from './cms.service.js';
 import {
   CmsEntry,
   CmsEntrySchema,
@@ -13,7 +13,7 @@ import {
   CmsModelSchema,
   CmsRevision,
   CmsRevisionSchema,
-} from './schemas/cms.schemas';
+} from './schemas/cms.schemas.js';
 
 @Module({
   imports: [
